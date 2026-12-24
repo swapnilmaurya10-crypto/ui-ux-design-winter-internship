@@ -1,0 +1,77 @@
+<mxfile host="app.diagrams.net" modified="2026-12-23T02:00:00.000Z" agent="StayCheck UX Research" version="24.0.0" type="device">
+  <diagram id="staycheck-user-flow" name="PG Booking User Flow">
+    <mxGraphModel dx="1200" dy="760" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <!-- Start -->
+        <mxCell id="n1" value="START&#10;Open StayCheck App" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#1E3A5F;strokeColor=#1E3A5F;fontColor=#FFFFFF;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="130" width="150" height="60" as="geometry"/>
+        </mxCell>
+        <!-- Screen 1 -->
+        <mxCell id="n2" value="1. Home &amp; Search&#10;College, FROM–TO dates,&#10;budget &amp; sharing" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E3A5F;strokeWidth=2;fontColor=#111827;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="230" y="125" width="165" height="70" as="geometry"/>
+        </mxCell>
+        <!-- Screen 2 -->
+        <mxCell id="n3" value="2. Results &amp; Filters&#10;Student-only, food, Wi-Fi,&#10;all-in est. cost" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E3A5F;strokeWidth=2;fontColor=#111827;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="435" y="125" width="165" height="70" as="geometry"/>
+        </mxCell>
+        <!-- Decision: Match Found? -->
+        <mxCell id="d1" value="Match&#10;Found?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#F4F5F7;strokeColor=#111827;strokeWidth=1.5;fontColor=#111827;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="645" y="110" width="110" height="100" as="geometry"/>
+        </mxCell>
+        <!-- Adjust Filters -->
+        <mxCell id="a1" value="Adjust Filters /&#10;Budget / Radius" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#6B7280;dashed=1;fontColor=#374151;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="447" y="25" width="140" height="50" as="geometry"/>
+        </mxCell>
+        <!-- Screen 3 -->
+        <mxCell id="n4" value="3. PG Detail Screen&#10;Unedited photos, reviews,&#10;meter rate &amp; distance" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E3A5F;strokeWidth=2;fontColor=#111827;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="800" y="125" width="170" height="70" as="geometry"/>
+        </mxCell>
+        <!-- Verify First Decision -->
+        <mxCell id="d2" value="Verify&#10;First?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#F4F5F7;strokeColor=#111827;strokeWidth=1.5;fontColor=#111827;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="830" y="255" width="110" height="95" as="geometry"/>
+        </mxCell>
+        <!-- Call / Visit -->
+        <mxCell id="a2" value="Call Manager or&#10;Schedule Visit" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#6B7280;dashed=1;fontColor=#374151;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="990" y="275" width="130" height="55" as="geometry"/>
+        </mxCell>
+        <!-- Screen 4 -->
+        <mxCell id="n5" value="4. All-In Cost &amp; Terms&#10;Rent, utilities, lock-in,&#10;GST &amp; exit fee upfront" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E3A5F;strokeWidth=2;fontColor=#111827;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="615" y="268" width="170" height="70" as="geometry"/>
+        </mxCell>
+        <!-- Accept Terms Decision -->
+        <mxCell id="d3" value="Accept&#10;Terms?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#F4F5F7;strokeColor=#111827;strokeWidth=1.5;fontColor=#111827;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="462" y="255" width="110" height="95" as="geometry"/>
+        </mxCell>
+        <!-- Pay Token -->
+        <mxCell id="n6" value="Pay ₹1,000 Token (UPI)&#10;Clear refundable policy" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E3A5F;strokeWidth=2;fontColor=#111827;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="250" y="268" width="170" height="70" as="geometry"/>
+        </mxCell>
+        <!-- Screen 5 / End -->
+        <mxCell id="n7" value="5. END: Confirmed&#10;Receipt, move-in photos,&#10;tickets &amp; deposit tracker" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#1E3A5F;strokeColor=#1E3A5F;fontColor=#FFFFFF;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="268" width="170" height="70" as="geometry"/>
+        </mxCell>
+        <!-- Connectors -->
+        <mxCell id="e1" edge="1" source="n1" target="n2" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#374151;strokeWidth=1.5;" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" edge="1" source="n2" target="n3" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#374151;strokeWidth=1.5;" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" edge="1" source="n3" target="d1" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#374151;strokeWidth=1.5;" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" value="No" edge="1" source="d1" target="a1" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#6B7280;strokeWidth=1.3;fontColor=#374151;" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e5" edge="1" source="a1" target="n3" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#6B7280;strokeWidth=1.3;" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e6" value="Yes" edge="1" source="d1" target="n4" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#1E3A5F;strokeWidth=1.5;fontColor=#1E3A5F;fontStyle=1;" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e7" edge="1" source="n4" target="d2" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#374151;strokeWidth=1.5;" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e8" value="Yes" edge="1" source="d2" target="a2" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#6B7280;strokeWidth=1.3;fontColor=#374151;" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e9" edge="1" source="a2" target="n5" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#6B7280;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=0.5;entryY=1;" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="1055" y="385"/><mxPoint x="700" y="385"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" value="No" edge="1" source="d2" target="n5" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#1E3A5F;strokeWidth=1.5;fontColor=#1E3A5F;fontStyle=1;" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e11" edge="1" source="n5" target="d3" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#374151;strokeWidth=1.5;" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e12" value="No (Compare)" edge="1" source="d3" target="n3" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#6B7280;strokeWidth=1.3;dashed=1;fontColor=#6B7280;" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e13" value="Yes" edge="1" source="d3" target="n6" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#1E3A5F;strokeWidth=1.5;fontColor=#1E3A5F;fontStyle=1;" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e14" edge="1" source="n6" target="n7" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#1E3A5F;strokeWidth=1.8;" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
