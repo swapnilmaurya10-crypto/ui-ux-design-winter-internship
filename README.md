@@ -4,12 +4,12 @@ Work completed during the 4-week UI/UX Design Winter Internship (16 Dec 2026 –
 
 ## Progress
 
-| Week | Task | Status |
-|------|------|--------|
-| Week 1 | Understand the User | Submitted / In Progress |
-| Week 2 | Pending | — |
-| Week 3 | Pending | — |
-| Week 4 | Pending | — |
+| Week | Task | Status | Score |
+|------|------|--------|-------|
+| Week 1 | Understand the User | Evaluated | 61.6 / 100 |
+| Week 2 | Plan the Flow | Ready for Submission | — |
+| Week 3 | Pending | — | — |
+| Week 4 | Pending | — | — |
 
 ## Week 1: Understand the User
 
@@ -20,12 +20,26 @@ Work completed during the 4-week UI/UX Design Winter Internship (16 Dec 2026 –
 - [Week1_Understand_the_User_Report.docx](week-1-understand-the-user/Week1_Understand_the_User_Report.docx) — Editable 3-page report (Word, 14 KB)
 - [Play_Store_Reviews_Raw_30.md](week-1-understand-the-user/Play_Store_Reviews_Raw_30.md) — Transcript of 30 Google Play Store reviews (15 Stanza Living, 15 Zolo Coliving)
 
-### Summary
-- Reviewed 30 Google Play Store reviews across **Stanza Living** (`4.5★`, 36K reviews) and **Zolo Coliving** (`3.2★`, 25.2K reviews).
-- Identified 5 core pain points: hidden utility/exit fees, delayed deposit and booking-token refunds, misleading photos and missing filters, unresponsive support / auto-closed tickets, and maintenance or hygiene issues.
-- Prepared 6 short research questions alongside 5 anonymous secondary review-pattern samples (with planned live interview participants noted clearly as pending collection).
-- Built 2 user personas (**Aarav Mehta, 19** and **Priya Nair, 23**) and 4 design recommendations to carry into Week 2.
+---
 
-### Apps Reviewed
+## Week 2: Plan the Flow
+
+**App Concept:** **StayCheck** — transparent student PG & hostel finder designed directly from Week 1 findings.
+
+### Deliverables
+- [Week2_Plan_the_Flow_Report.pdf](week-2-plan-the-flow/Week2_Plan_the_Flow_Report.pdf) — 3-page report with user stories, flow, wireframes & metrics (PDF, 513 KB)
+- [Week2_Plan_the_Flow_Report.docx](week-2-plan-the-flow/Week2_Plan_the_Flow_Report.docx) — Editable 3-page report (Word, 451 KB)
+- [pg_finder_user_flow.drawio](week-2-plan-the-flow/pg_finder_user_flow.drawio) — Editable draw.io flowchart source (open at [app.diagrams.net](https://app.diagrams.net/))
+- Wireframe & Flow PNG Assets:
+  - [user_flow.png](week-2-plan-the-flow/assets/user_flow.png)
+  - [wireframes_1_3.png](week-2-plan-the-flow/assets/wireframes_1_3.png)
+  - [wireframes_4_5.png](week-2-plan-the-flow/assets/wireframes_4_5.png)
+
+### Summary
+- Wrote **3 user stories** with concrete acceptance criteria tied to Week 1 personas (**Aarav Mehta, 19** and **Priya Nair, 23**) and specific Play Store review citations.
+- Mapped the **main task user flow** in draw.io from opening the app to booking confirmation and stay tracking, including edge cases (no match loop, manager call/visit branch, terms rejection, UPI drop-off).
+- Designed **5 low-fidelity mobile wireframes** (boxes and labels only): Home & Search, Results & Filters, PG Detail & Verify, All-In Cost & Booking, and Confirmed & My Stay.
+
+### Apps Reviewed (Week 1)
 - [Stanza Living – Rent a PG/Hostel (Google Play)](https://play.google.com/store/apps/details?id=com.stanzaliving.app&hl=en_IN&gl=IN)
 - [Zolo Coliving – Rent PG Online (Google Play)](https://play.google.com/store/apps/details?id=com.zelo.customer&hl=en_IN&gl=IN)
