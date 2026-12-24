@@ -27,6 +27,8 @@ Work completed during the 4-week UI/UX Design Winter Internship (16 Dec 2026 –
 **App Concept:** **StayCheck** — transparent student PG & hostel finder designed directly from Week 1 findings.
 
 ### Deliverables
+- [FigJam User Flow (Live Editable)](https://www.figma.com/board/vgiUGckhYetx3Q88XAEqmJ) — Main task flowchart in FigJam
+- [Figma Low-Fidelity Wireframes (5 Editable Screens)](https://www.figma.com/design/nf57tHdI3OMWYoygFEt7SX) — Built with Auto Layout & reusable BottomNav component
 - [Week2_Plan_the_Flow_Report.pdf](week-2-plan-the-flow/Week2_Plan_the_Flow_Report.pdf) — 3-page report with user stories, flow, wireframes & metrics (PDF, 513 KB)
 - [Week2_Plan_the_Flow_Report.docx](week-2-plan-the-flow/Week2_Plan_the_Flow_Report.docx) — Editable 3-page report (Word, 451 KB)
 - [pg_finder_user_flow.drawio](week-2-plan-the-flow/pg_finder_user_flow.drawio) — Editable draw.io flowchart source (open at [app.diagrams.net](https://app.diagrams.net/))
